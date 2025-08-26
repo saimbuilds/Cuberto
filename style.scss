@@ -145,10 +145,17 @@ html, body{
             justify-content: flex-end;
             height: inherit;
             // border: 1px dashed seagreen;
+            
             .images{
                 width: 90%;
                 height: 90%;
                 background-color: red;
+                overflow: hidden;
+                img{
+                    height: 100%;
+                    width: 100%;
+                    overflow: hidden;
+                }
             }
         }
     }

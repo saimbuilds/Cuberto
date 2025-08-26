@@ -141,6 +141,12 @@ html, body {
   width: 90%;
   height: 90%;
   background-color: red;
+  overflow: hidden;
+}
+#featured #fimages #fright .images img {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
 }
 
 .btndiv {
